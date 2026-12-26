@@ -94,7 +94,7 @@ erDiagram
         TEXT review_creation_date
         TEXT review_answer_timestamp
     }
-    ```
+```
 
 ## Relationship Legend & Modeling Notes
 * **Solid lines (`--`) — Enforced Foreign Keys:** Backed by DDL `FOREIGN KEY` constraints and verified with `PRAGMA foreign_key_check` (0 violations).
