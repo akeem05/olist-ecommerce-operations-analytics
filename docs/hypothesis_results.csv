@@ -1,0 +1,6 @@
+hypothesis,test,statistic,raw_p,effect_size,holm_adj_p,decision_alpha_0.05
+H1 (Delivery SLA -> Review Score),Welch's t-test (calendar-day),100.742,0.0,Cohen's d = 1.708 (+2.02 stars),0.0,Reject H0 (Significant)
+H2 (Handling Variance Across Categories),Kruskal-Wallis H (top 12 single-cat),839.44,6.427228881997581e-173,eps² = 0.0125; overall Cov share = 14.2%,1.9281686645992743e-172,Reject H0 (Significant)
+"H3 (Freight Ratio -> Repeat Freq, Low-Ticket)",Spearman rho (first order < median),0.0076,0.10118978750409753,Spearman rho = 0.0076 (chi2=8.22),0.10118978750409753,Fail to Reject H0
+H4a (Repeat Rate < 5%),Exact Binomial (one-sided <0.05),0.03,2.3315662319696508e-200,"3.00% [2.89%, 3.11%]",9.326264927878603e-200,Reject H0 (Significant)
+H4b (1st-Order Late -> Repeat Rate),Two-proportion z-test,-2.337,0.019433033723059982,RR = 0.83x (-0.52 pp),0.038866067446119965,Reject H0 (Significant)
